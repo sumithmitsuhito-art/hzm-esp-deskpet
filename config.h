@@ -15,3 +15,4 @@
 #define CHAR_RX_UUID "6e400002-b5a3-f393-e0a9-e50e24dcca9e" //手机命令通道
 #define CHAR_TX_UUID "6e400003-b5a3-f393-e0a9-e50e24dcca9e" //板子推送通道
 
+#define FRAME_MS 300    //每帧动画间隔

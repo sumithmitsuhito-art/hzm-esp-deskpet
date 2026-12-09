@@ -16,7 +16,7 @@
 
 项目结构
 
-```
+```text
 desktoppet/
 desktop.ino 主程序
 config.h 配置文件

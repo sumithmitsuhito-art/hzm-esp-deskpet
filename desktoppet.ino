@@ -1,9 +1,14 @@
-void setup() {
-  // put your setup code here, to run once:
+#include<U8g2lib.h>
 
+#include"config.h"
+#include"display.h"
+
+void setup() {
+  Serial.begin(115200);
+  displayInit();
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
-
+  displayShowPet();
+  delay(1000);
 }

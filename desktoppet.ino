@@ -3,14 +3,15 @@
 #include"config.h"
 #include"display.h"
 #include"pet.h"
+#include"ble_server.h"
 
 void setup() {
   Serial.begin(115200);
-  displayInit();
+  bleServerInit();
   petStateInit();
+  displayInit();
 }
 
 void loop() {
-  petStateUpdate();
   displayPetFrame();
 }

@@ -18,13 +18,13 @@
 
 ```text
 desktoppet/
-desktop.ino 主程序
-config.h 配置文件
-display.h/.cpp 显示模块
-pet.h/.cpp 宠物模块
-storage.h/.cpp 存档模块
-ble_server.h/.cpp 蓝牙模块
-protocol.h/.cpp 通信协议
+  desktop.ino       主程序
+  config.h          配置文件
+  display.h/.cpp    显示模块
+  pet.h/.cpp        宠物模块
+  storage.h/.cpp    存档模块
+  ble_server.h/.cpp 蓝牙模块
+  protocol.h/.cpp   通信协议
 ```
 
 ## 3、主要硬件

@@ -11,14 +11,7 @@ void petStateInit(){
 
 //宠物状态管理
 void petStateUpdate(){
-    //每5秒转换一次状态
-    int now = millis();
-    static int lastChange = 0;
-    if (now - lastChange >= 5000){
-        lastChange = now;
-        state = state == IDLE ? ACT:IDLE;
-    }
-    
+    state = state == IDLE ? ACT:IDLE;
 }
 
 //状态查询

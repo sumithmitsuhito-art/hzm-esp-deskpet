@@ -13,6 +13,6 @@
 #define BLE_DEVICE_NAME "DeskPet"   //蓝牙名称
 #define SERVICE_UUID "6e400001-b5a3-f393-e0a9-e50e24dcca9e" //蓝牙服务UUID
 #define CHAR_RX_UUID "6e400002-b5a3-f393-e0a9-e50e24dcca9e" //手机命令通道
-#define CHAR_TX_UUID "6e400003-b5a3-f393-e0a9-e50e24dcca9e" //板子推送通道
+#define CHAR_TX_UUID "6e400003-b5a3-f393-e0a9-e50e24dcca9e" //开发板推送通道
 
 #define FRAME_MS 300    //每帧动画间隔

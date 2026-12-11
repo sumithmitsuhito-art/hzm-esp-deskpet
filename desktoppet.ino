@@ -5,6 +5,7 @@
 #include"pet.h"
 #include"ble_server.h"
 #include"oled_display.h"
+#include"buzzer.h"
 
 void setup() {
   Serial.begin(115200);
@@ -12,6 +13,7 @@ void setup() {
   petStateInit();
   oledDisplayInit();
   tftDisplayInit();
+  buzzerPlaySongs();
 }
 
 void loop() {

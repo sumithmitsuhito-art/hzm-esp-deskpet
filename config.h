@@ -24,3 +24,5 @@
 #define CHAR_TX_UUID "6e400003-b5a3-f393-e0a9-e50e24dcca9e" //开发板推送通道
 
 #define FRAME_MS 300    //每帧动画间隔
+
+#define PIN_BUZZER 13

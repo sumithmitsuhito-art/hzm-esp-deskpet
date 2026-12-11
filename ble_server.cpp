@@ -11,11 +11,24 @@
 class RxCallbacks : public BLECharacteristicCallbacks{
     public:
     //特征值被改写时调用该函数
-    void onWrite(BLECharacteristic* pCharacteristic){
+    void onWrite(BLECharacteristic* pCharacteristic) override{
         petStateUpdate();   //改变宠物状态
         String value = pCharacteristic->getValue(); //获取被改写的特征值
         Serial.print("Received:");
         Serial.println(value);
+    }
+};
+
+//服务回调类，蓝牙断开自动广播
+class ServerCallbacks : public BLEServerCallbacks{
+    public:
+    void onConnect(BLEServer* pServer) override{
+        Serial.println("BLE connected");
+    }
+
+    void onDisconnect(BLEServer* pServer) override{
+        Serial.println("BLE disconnected, restart advertising");
+        pServer->startAdvertising();
     }
 };
 
@@ -34,4 +47,7 @@ void bleServerInit(){
 
     service->start();   //启动服务
     server->getAdvertising()->start();  //开始BLE广播，让外部设备可以发现蓝牙连接
+
+    //断开连接之后自动重连
+    server->setCallbacks(new ServerCallbacks());
 }

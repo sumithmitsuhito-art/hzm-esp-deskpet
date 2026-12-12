@@ -25,4 +25,5 @@
 
 #define FRAME_MS 300    //每帧动画间隔
 
-#define PIN_BUZZER 13
+#define PIN_BUZZER 13   //蜂鸣器引脚
+#define NOTE_GAP_MS 50  //音符间最小间隔

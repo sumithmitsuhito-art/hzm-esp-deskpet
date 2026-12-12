@@ -6,13 +6,16 @@
 #include"config.h"
 #include"ble_server.h"
 #include"pet.h"
+#include"buzzer.h"
 
 //定义接收类
 class RxCallbacks : public BLECharacteristicCallbacks{
     public:
     //特征值被改写时调用该函数
     void onWrite(BLECharacteristic* pCharacteristic) override{
+        //仅供测试使用
         petStateUpdate();   //改变宠物状态
+        buzzerPlaySongs();  //播放提示音乐
         String value = pCharacteristic->getValue(); //获取被改写的特征值
         Serial.print("Received:");
         Serial.println(value);

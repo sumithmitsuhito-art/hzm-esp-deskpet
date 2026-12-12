@@ -26,24 +26,7 @@
 #define A5 880
 #define B5 988
 
-static const uint16_t littleStar[][2] PROGMEM = {
-    {C4, 1000},
-    {C4, 1000},
-    {G4, 1000},
-    {G4, 1000},
-    {A4, 1000},
-    {A4, 1000},
-    {G4, 2000},
-    {F4, 1000},
-    {F4, 1000},
-    {E4, 1000},
-    {E4, 1000},
-    {D4, 1000},
-    {D4, 1000},
-    {C4, 2000},
-};
-
-static const uint16_t hzm[][2] PROGMEM = {
+static const uint16_t theForestRestaurant[][2] PROGMEM = {
     {G4, 300},
     {G4, 300},
     {E4, 300},

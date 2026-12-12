@@ -13,10 +13,11 @@ void setup() {
   petStateInit();
   oledDisplayInit();
   tftDisplayInit();
-  buzzerPlaySongs();
+  buzzerInit();
 }
 
 void loop() {
+  buzzerUpdate();
   tftDisplayPetFrames();
   oledDisplayTime();
 }

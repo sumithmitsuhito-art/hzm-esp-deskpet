@@ -12,8 +12,8 @@ void buzzerInit(){
     pinMode(PIN_BUZZER, OUTPUT);
 
     //音符最低时值要大于最小间隔
-    for(int i = 0; i < sizeof(theForestRestaurant) / sizeof(theForestRestaurant[0]); i++){
-        assert(theForestRestaurant[i][1] > NOTE_GAP_MS);
+    for(int i = 0; i < sizeof(ForestRestaurant) / sizeof(ForestRestaurant[0]); i++){
+        assert(ForestRestaurant[i][1] > NOTE_GAP_MS);
     }
 }
 
@@ -45,16 +45,16 @@ void buzzerUpdate(){
         return;
     }
     //间隔不够直接返回
-    if(nextNoteIndex > 0 && millis() - lastNoteStart < theForestRestaurant[nextNoteIndex - 1][1]){
+    if(nextNoteIndex > 0 && millis() - lastNoteStart < ForestRestaurant[nextNoteIndex - 1][1]){
         return;
     }
     //播放结束
-    if(nextNoteIndex >= sizeof(theForestRestaurant) / sizeof(theForestRestaurant[0])){
+    if(nextNoteIndex >= sizeof(ForestRestaurant) / sizeof(ForestRestaurant[0])){
         isPlaying = false;
         return;
     }
 
-    tone(PIN_BUZZER, theForestRestaurant[nextNoteIndex][0], theForestRestaurant[nextNoteIndex][1] - NOTE_GAP_MS);
+    tone(PIN_BUZZER, ForestRestaurant[nextNoteIndex][0], ForestRestaurant[nextNoteIndex][1] - NOTE_GAP_MS);
     lastNoteStart = millis();
     nextNoteIndex++;
 }

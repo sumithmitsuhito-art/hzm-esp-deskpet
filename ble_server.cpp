@@ -16,6 +16,7 @@ class RxCallbacks : public BLECharacteristicCallbacks{
         //仅供测试使用
         petStateUpdate();   //改变宠物状态
         buzzerPlaySongs();  //播放提示音乐
+        
         String value = pCharacteristic->getValue(); //获取被改写的特征值
         Serial.print("Received:");
         Serial.println(value);
